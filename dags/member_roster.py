@@ -20,7 +20,7 @@ def generate_roster_file():
 with DAG(
     dag_id="epic_ca_member_roster",
     start_date=datetime(2026, 12, 8),
-    schedule="0 6 * * *",
+    schedule="0 8 * * *",
     catchup=False
 ) as dag:
 
